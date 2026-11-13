@@ -1,0 +1,12 @@
+zh_CN:
+  feishu_login:
+    name: "飞书"
+  plugins:
+    discourse_feishu_login:
+      name: "飞书登录"
+  site_settings:
+    feishu_login_enabled: "启用飞书登录"
+    feishu_login_client_id: "飞书应用的 App ID"
+    feishu_login_client_secret: "飞书应用的 App Secret"
+    feishu_login_scope: "授权 scope，空格分隔多个；默认留空，即最小权限"
+    feishu_login_button_title: "飞书登录按钮显示的文字"

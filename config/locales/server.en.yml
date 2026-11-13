@@ -1,0 +1,12 @@
+en:
+  feishu_login:
+    name: "Feishu"
+  plugins:
+    discourse_feishu_login:
+      name: "Feishu Login"
+  site_settings:
+    feishu_login_enabled: "Enable Feishu login"
+    feishu_login_client_id: "App ID of the Feishu app"
+    feishu_login_client_secret: "App Secret of the Feishu app"
+    feishu_login_scope: "OAuth scopes, space separated; empty by default, i.e. minimal permission"
+    feishu_login_button_title: "Text shown on the Feishu login button"

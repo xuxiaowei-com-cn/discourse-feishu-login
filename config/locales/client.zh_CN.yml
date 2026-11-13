@@ -1,0 +1,13 @@
+zh_CN:
+  js:
+    login:
+      feishu:
+        name: "飞书"
+        title: "使用飞书登录"
+        sr_title: "使用飞书登录"
+        message: "使用飞书进行身份验证"
+  admin_js:
+    admin:
+      site_settings:
+        categories:
+          feishu: "飞书登录"

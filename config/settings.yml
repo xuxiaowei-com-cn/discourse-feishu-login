@@ -1,0 +1,29 @@
+feishu:
+  feishu_login_enabled:
+    default: false
+    client: true
+    type: bool
+    area: "login"
+
+  feishu_login_client_id:
+    default: ""
+    type: string
+    area: "login"
+
+  feishu_login_client_secret:
+    default: ""
+    type: string
+    secret: true
+    area: "login"
+
+  # 最小权限：默认留空，不申请任何增量 scope；需要邮箱等字段时再填写
+  feishu_login_scope:
+    default: ""
+    type: string
+    area: "login"
+
+  feishu_login_button_title:
+    default: "飞书登录"
+    client: true
+    type: string
+    area: "login"

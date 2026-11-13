@@ -1,0 +1,13 @@
+en:
+  js:
+    login:
+      feishu:
+        name: "Feishu"
+        title: "Log in with Feishu"
+        sr_title: "Log in with Feishu"
+        message: "Authenticate with Feishu"
+  admin_js:
+    admin:
+      site_settings:
+        categories:
+          feishu: "Feishu Login"
